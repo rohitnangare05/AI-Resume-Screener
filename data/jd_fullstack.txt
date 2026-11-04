@@ -1,0 +1,12 @@
+Full Stack Developer (Fresher)
+
+Requirements
+- Strong knowledge of JavaScript, React.js and Node.js with Express
+- Experience with MongoDB and building REST APIs
+- Version control using Git
+- Basic Docker knowledge
+
+Nice to have
+- TypeScript
+- AWS
+- Agile methodology

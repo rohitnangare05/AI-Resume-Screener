@@ -1,0 +1,46 @@
+skill,aliases,category
+python,python3|py,language
+java,core java,language
+c,c language|c programming,language
+c++,cpp|c plus plus,language
+javascript,js|ecmascript|java script,language
+typescript,ts,language
+html,html5,web
+css,css3,web
+react,react.js|reactjs,frontend
+angular,angularjs,frontend
+node.js,nodejs|node js|node,backend
+express,express.js|expressjs,backend
+fastapi,fast api,backend
+django,,backend
+flask,,backend
+spring boot,springboot,backend
+mongodb,mongo db|mongo,database
+mysql,my sql,database
+postgresql,postgres,database
+sql,structured query language,database
+dbms,database management system|database management systems,database
+rest api,restful api|rest apis|restful apis,backend
+git,,tools
+github,,tools
+docker,,devops
+kubernetes,k8s,devops
+aws,amazon web services,cloud
+azure,microsoft azure,cloud
+linux,,tools
+data structures,dsa|data structures and algorithms,cs
+algorithms,,cs
+oop,object oriented programming|object-oriented programming,cs
+machine learning,ml,ai
+deep learning,dl,ai
+nlp,natural language processing,ai
+pandas,,data
+numpy,,data
+scikit-learn,sklearn|scikit learn,ai
+tensorflow,,ai
+pytorch,,ai
+power bi,powerbi,data
+tableau,,data
+excel,ms excel|microsoft excel,data
+authentication,jwt|json web token,backend
+agile,scrum,process
