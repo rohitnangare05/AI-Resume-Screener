@@ -3,44 +3,155 @@ python,python3|py,language
 java,core java,language
 c,c language|c programming,language
 c++,cpp|c plus plus,language
+c#,c sharp|csharp,language
 javascript,js|ecmascript|java script,language
 typescript,ts,language
+php,,language
+ruby,,language
+kotlin,,language
+swift,,language
+scala,,language
+rust,,language
+golang,go lang|go programming,language
+dart,,language
+perl,,language
+matlab,,language
+r programming,r language,language
+bash,shell scripting|shell script,language
+sql,structured query language,database
+plsql,pl/sql,database
 html,html5,web
 css,css3,web
+responsive design,responsive web design|mobile-first,web
+wordpress,,web
+bootstrap,,web
+tailwind css,tailwind|tailwindcss,web
+sass,scss,web
+jquery,,web
+ui/ux design,ui ux|ux design|ui design|user interface design,web
+figma,,web
+photoshop,adobe photoshop,web
+seo,search engine optimization|search engine optimisation,web
 react,react.js|reactjs,frontend
 angular,angularjs,frontend
+vue.js,vuejs|vue js|vue,frontend
+next.js,nextjs|next js,frontend
+redux,,frontend
 node.js,nodejs|node js|node,backend
 express,express.js|expressjs,backend
 fastapi,fast api,backend
 django,,backend
 flask,,backend
 spring boot,springboot,backend
+asp.net,asp net|dotnet|.net,backend
+laravel,,backend
+rest api,restful api|rest apis|restful apis|restful web services,backend
+graphql,,backend
+microservices,microservice|micro services,backend
+authentication,jwt|json web token|oauth,backend
+websockets,websocket|socket.io,backend
 mongodb,mongo db|mongo,database
 mysql,my sql,database
 postgresql,postgres,database
-sql,structured query language,database
+sqlite,,database
+sql server,mssql|microsoft sql server|ms sql,database
+oracle,oracle database|oracle db,database
+redis,,database
+firebase,,database
+dynamodb,,database
+cassandra,,database
+elasticsearch,elastic search,database
+nosql,no sql|non-relational databases,database
 dbms,database management system|database management systems,database
-rest api,restful api|rest apis|restful apis,backend
-git,,tools
-github,,tools
+database design,normalization|er diagram|er diagrams,database
+sqlalchemy,,database
 docker,,devops
 kubernetes,k8s,devops
+jenkins,,devops
+ci/cd,cicd|ci cd|continuous integration|continuous deployment,devops
+terraform,,devops
+ansible,,devops
+nginx,,devops
+devops,,devops
 aws,amazon web services,cloud
 azure,microsoft azure,cloud
+gcp,google cloud|google cloud platform,cloud
+firebase hosting,,cloud
 linux,,tools
-data structures,dsa|data structures and algorithms,cs
-algorithms,,cs
-oop,object oriented programming|object-oriented programming,cs
+git,,tools
+github,,tools
+gitlab,,tools
+bitbucket,,tools
+github actions,,tools
+jira,,tools
+swagger,openapi,tools
+jupyter,jupyter notebook|jupyter notebooks,tools
+pandas,,data
+numpy,,data
+matplotlib,,data
+seaborn,,data
+data analysis,data analytics,data
+data visualization,data visualisation,data
+statistics,statistical analysis,data
+excel,ms excel|microsoft excel,data
+power bi,powerbi,data
+tableau,,data
+big data,,data
+hadoop,,data
+apache spark,pyspark,data
+apache airflow,airflow,data
+etl,,data
 machine learning,ml,ai
 deep learning,dl,ai
 nlp,natural language processing,ai
-pandas,,data
-numpy,,data
+computer vision,,ai
+opencv,,ai
 scikit-learn,sklearn|scikit learn,ai
 tensorflow,,ai
+keras,,ai
 pytorch,,ai
-power bi,powerbi,data
-tableau,,data
-excel,ms excel|microsoft excel,data
-authentication,jwt|json web token,backend
+spacy,,ai
+nltk,,ai
+hugging face,huggingface,ai
+bert,,ai
+transformers,transformer models,ai
+generative ai,genai|gen ai|llm|llms|large language models,ai
+mlops,,ai
+android,android development,mobile
+ios,ios development,mobile
+flutter,,mobile
+react native,,mobile
+junit,,testing
+pytest,,testing
+selenium,,testing
+cypress,,testing
+jest,,testing
+postman,,testing
+unit testing,unit tests,testing
+software testing,quality assurance|qa,testing
+test automation,automation testing,testing
+manual testing,,testing
+data structures,dsa|data structures and algorithms,cs
+algorithms,,cs
+oop,object oriented programming|object-oriented programming,cs
+operating systems,os,cs
+computer networks,networking|cn,cs
+design patterns,,cs
+system design,,cs
+multithreading,multi-threading|concurrency,cs
+sdlc,software development life cycle,cs
+version control,source control,cs
+cybersecurity,cyber security|information security,security
+cryptography,,security
+penetration testing,pentesting|ethical hacking,security
+owasp,,security
 agile,scrum,process
+kanban,,process
+blockchain,,other
+solidity,,other
+iot,internet of things,other
+arduino,,other
+raspberry pi,,other
+sap,,other
+salesforce,,other
+autocad,,other
