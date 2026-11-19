@@ -1,0 +1,15 @@
+Java Backend Developer (Fresher)
+
+About the role
+You will build reliable server-side services for an online business and work closely with a team of developers and testers.
+You will write clean, well-tested code and take part in code reviews.
+
+Requirements
+- Strong knowledge of Java and Spring Boot
+- Experience with MySQL and building REST APIs
+- Working knowledge of Git
+
+Nice to have
+- Docker
+- Microservices
+- Experience with AWS

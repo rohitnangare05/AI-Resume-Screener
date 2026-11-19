@@ -1,0 +1,11 @@
+Computer Science Graduate
+
+Summary
+Graduate with hands-on experience building web applications in college projects.
+
+Skills
+JavaScript, React.js, Node.js, MongoDB, HTML, CSS, Git
+
+Projects
+- Task manager web app using React.js and Node.js with MongoDB storage.
+- Student portal with a login page and a dashboard.

@@ -1,0 +1,11 @@
+Business Reporting Assistant
+
+Summary
+Assistant who prepares regular reports for a retail team.
+
+Skills
+SQL, Excel, Tableau
+
+Projects
+- Prepared monthly sales reports in Excel with pivot tables.
+- Created a store performance dashboard in Tableau.

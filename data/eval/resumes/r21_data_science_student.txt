@@ -1,0 +1,11 @@
+Data Science Student
+
+Summary
+Student who enjoys finding patterns in data and building simple prediction models.
+
+Skills
+Python, SQL, Pandas, NumPy, scikit-learn, machine learning, Matplotlib
+
+Projects
+- Customer churn prediction using scikit-learn.
+- Analysed a retail database with SQL and Pandas.

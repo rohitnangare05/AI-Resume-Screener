@@ -1,0 +1,15 @@
+Full Stack Web Developer (Fresher)
+
+About the role
+You will design, build and maintain web applications used by customers every day, working with a small friendly engineering team.
+You will take features from idea to release and fix problems found in production.
+
+Requirements
+- Strong knowledge of JavaScript, React.js and Node.js with Express
+- Experience with MongoDB and building REST APIs
+- Working knowledge of Git
+
+Nice to have
+- Docker knowledge
+- TypeScript
+- Experience with AWS

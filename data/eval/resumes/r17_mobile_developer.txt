@@ -1,0 +1,11 @@
+Mobile App Developer
+
+Summary
+Developer who builds mobile apps for phones.
+
+Skills
+Android, Kotlin, Firebase, Git
+
+Projects
+- Built a fitness tracking app for Android phones.
+- Added sign-in and cloud storage using Firebase.

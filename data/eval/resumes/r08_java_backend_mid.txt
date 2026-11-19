@@ -1,0 +1,11 @@
+Java Programming Student
+
+Summary
+Student who built database-driven desktop and web programs in Java.
+
+Skills
+Java, MySQL, Git, servlets, JDBC
+
+Projects
+- Library management system using Java and MySQL.
+- Simple login and registration module using servlets.

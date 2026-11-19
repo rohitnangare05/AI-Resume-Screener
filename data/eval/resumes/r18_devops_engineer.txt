@@ -1,0 +1,11 @@
+DevOps Engineer
+
+Summary
+Engineer who automates builds and keeps servers running smoothly.
+
+Skills
+Docker, Kubernetes, AWS, Linux, Jenkins, Git, Terraform
+
+Projects
+- Automated build and release pipelines with Jenkins.
+- Managed cloud servers with Terraform and ran containers on Kubernetes.

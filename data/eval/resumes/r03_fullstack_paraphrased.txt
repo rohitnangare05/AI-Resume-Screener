@@ -1,0 +1,13 @@
+Software Engineering Fresher
+
+Summary
+Fresher who has built complete web products, writing both the server side and the browser side.
+
+Skills
+Server-side web services, document-oriented databases, reusable user-interface components, branching and pull requests
+
+Projects
+- Built server-side web services with a widely used event-driven runtime and a document-oriented database.
+- Created interactive browser interfaces from reusable components.
+- Exposed JSON endpoints over HTTP for the front end to consume.
+- Tracked changes in shared code repositories with branching and pull requests.

@@ -1,0 +1,11 @@
+Machine Learning Engineer
+
+Summary
+Engineer who trains and evaluates models and prepares them for use in products.
+
+Skills
+Python, machine learning, scikit-learn, Pandas, NumPy, TensorFlow, deep learning, NLP, Docker
+
+Projects
+- Built a sentiment classifier for product reviews using scikit-learn and NLP.
+- Trained an image classifier with TensorFlow and packaged it with Docker.

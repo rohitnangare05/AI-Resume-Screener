@@ -1,0 +1,7 @@
+Fresher Seeking Opportunities
+
+Summary
+Fresher looking for a first job in the software industry.
+
+Skills
+JavaScript, React.js, Node.js, Express.js, MongoDB, REST API, Git, Docker, TypeScript, AWS, Python, SQL, Pandas, Excel, Power BI, Tableau, statistics, Java, Spring Boot, MySQL, microservices, machine learning, scikit-learn, NumPy, TensorFlow, deep learning, HTML, CSS, responsive design, Tailwind CSS, Figma

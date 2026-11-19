@@ -1,0 +1,12 @@
+Data Analyst
+
+Summary
+Analyst who turns messy business data into reports that managers use.
+
+Skills
+Python, SQL, Pandas, Excel, Power BI, statistics, data visualization
+
+Projects
+- Built a sales dashboard in Power BI used for weekly review meetings.
+- Cleaned and merged customer datasets with Pandas.
+- Wrote SQL queries to track monthly revenue and returns.

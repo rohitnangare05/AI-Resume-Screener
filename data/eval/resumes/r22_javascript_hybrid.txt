@@ -1,0 +1,11 @@
+Web Development Graduate
+
+Summary
+Graduate who builds small web applications in college and in personal projects.
+
+Skills
+HTML, CSS, JavaScript, React.js, Node.js, Git
+
+Projects
+- Weather app built with React.js and a public data service.
+- Small Node.js server that stores notes in a file.

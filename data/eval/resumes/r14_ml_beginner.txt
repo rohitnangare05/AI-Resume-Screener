@@ -1,0 +1,11 @@
+Data Science Beginner
+
+Summary
+Beginner learning data science through online courses and small projects.
+
+Skills
+Python, Pandas, NumPy, Matplotlib
+
+Projects
+- Exploratory analysis of public datasets with Pandas and charts.
+- Completed an introductory machine learning course online.

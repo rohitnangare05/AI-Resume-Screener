@@ -1,0 +1,16 @@
+Frontend Developer (Fresher)
+
+About the role
+You will turn designs into fast, attractive and easy-to-use web pages that work well on phones and desktops.
+You will work closely with designers and fix visual and usability problems.
+
+Requirements
+- Strong knowledge of HTML and CSS
+- Experience with JavaScript and React.js
+- Responsive design
+- Working knowledge of Git
+
+Nice to have
+- TypeScript
+- Tailwind CSS
+- Figma

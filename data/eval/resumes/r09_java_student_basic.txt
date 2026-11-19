@@ -1,0 +1,11 @@
+Computer Science Student
+
+Summary
+Student with strong programming fundamentals who enjoys solving problems.
+
+Skills
+Java, C++, object-oriented programming, data structures and algorithms
+
+Projects
+- Console-based banking application in Java.
+- Sudoku solver using backtracking.

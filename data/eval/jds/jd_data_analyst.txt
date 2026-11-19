@@ -1,0 +1,14 @@
+Data Analyst (Fresher)
+
+About the role
+You will turn raw business data into clear findings that help managers make decisions.
+You will prepare tidy reports and explain the numbers to people who are not technical.
+
+Requirements
+- Strong knowledge of Python and SQL
+- Experience with Pandas for cleaning and preparing data
+- Comfortable with Excel
+
+Nice to have
+- Power BI or Tableau dashboards
+- Statistics

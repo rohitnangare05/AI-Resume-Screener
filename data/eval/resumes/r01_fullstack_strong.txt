@@ -1,0 +1,12 @@
+Final-year Computer Science Student
+
+Summary
+Student who enjoys building complete web applications from the database to the user interface.
+
+Skills
+JavaScript, TypeScript, React.js, Node.js, Express.js, MongoDB, HTML, CSS, Git, Docker
+
+Projects
+- Online bookstore: built a full-stack application with React.js, Node.js, Express.js and MongoDB.
+- Designed REST APIs for orders and payments and documented them for the team.
+- Used Git for team collaboration and Docker to package the application.

@@ -1,0 +1,11 @@
+Web Designer
+
+Summary
+Designer who builds simple business websites for small organisations.
+
+Skills
+HTML, CSS, WordPress
+
+Projects
+- Built a multi-page website for a local bakery.
+- Customised a WordPress theme and added contact and product pages.

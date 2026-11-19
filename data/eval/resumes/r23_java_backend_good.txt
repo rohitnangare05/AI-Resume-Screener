@@ -1,0 +1,11 @@
+Java Backend Developer
+
+Summary
+Developer with internship experience building services for an e-commerce company.
+
+Skills
+Java, Spring Boot, MySQL, REST APIs, Git
+
+Projects
+- Built product and cart services with Spring Boot and MySQL.
+- Wrote REST APIs consumed by the web and mobile apps.

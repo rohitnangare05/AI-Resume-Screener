@@ -1,0 +1,15 @@
+Machine Learning Engineer (Fresher)
+
+About the role
+You will help build models that learn from data and put them into products used by real customers.
+You will run experiments, measure the results and report what worked.
+
+Requirements
+- Strong knowledge of Python
+- Experience with machine learning using scikit-learn
+- Pandas and NumPy for preparing data
+
+Nice to have
+- TensorFlow or PyTorch
+- Deep learning
+- Docker

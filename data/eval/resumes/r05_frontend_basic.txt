@@ -1,0 +1,11 @@
+Web Development Trainee
+
+Summary
+Trainee who has completed a web design course and built small static websites.
+
+Skills
+HTML, CSS, JavaScript, Bootstrap, Git, responsive design
+
+Projects
+- Built a personal portfolio website with a responsive layout.
+- Created a restaurant landing page using Bootstrap.

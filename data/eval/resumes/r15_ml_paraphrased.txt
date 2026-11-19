@@ -1,0 +1,11 @@
+Applied Data Science Graduate
+
+Summary
+Graduate who builds prediction systems and checks how well they work.
+
+Skills
+Python, predictive modelling, model evaluation
+
+Projects
+- Trained predictive models to classify customer feedback and forecast demand using Python libraries.
+- Measured model quality on held-out test data and compared different approaches.

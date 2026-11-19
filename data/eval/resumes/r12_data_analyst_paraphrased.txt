@@ -1,0 +1,12 @@
+Data Graduate
+
+Summary
+Graduate who answers business questions with data and presents the findings clearly.
+
+Skills
+Python, spreadsheets, dashboards
+
+Projects
+- Cleaned and summarised large tabular datasets using a Python data-frame library.
+- Queried relational databases to answer business questions.
+- Built interactive dashboards and presented the findings to managers.

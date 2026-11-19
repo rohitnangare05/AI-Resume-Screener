@@ -1,0 +1,11 @@
+Python Web Developer
+
+Summary
+Developer who builds database-backed web applications in Python.
+
+Skills
+Python, Django, SQL, HTML, CSS, REST API, Git
+
+Projects
+- Student records portal built with Django and a SQL database.
+- Built REST API endpoints for a mobile app.

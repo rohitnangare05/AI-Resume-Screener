@@ -1,0 +1,12 @@
+Java Developer
+
+Summary
+Developer who has built and deployed server-side services for small business applications.
+
+Skills
+Java, Spring Boot, MySQL, REST APIs, Git, Docker, microservices, AWS
+
+Projects
+- Built an order management service with Spring Boot and MySQL.
+- Split a large application into small microservices and deployed them on AWS.
+- Packaged services with Docker and managed code in Git.

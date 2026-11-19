@@ -1,0 +1,11 @@
+Frontend Developer
+
+Summary
+Developer focused on clean, fast and accessible user interfaces.
+
+Skills
+HTML, CSS, JavaScript, TypeScript, React.js, Tailwind CSS, Figma, Git, responsive design
+
+Projects
+- Rebuilt an online shop interface with responsive layouts that work on phones and desktops.
+- Turned Figma designs into reusable React.js components.
