@@ -42,7 +42,7 @@ def match(resume_text, jd_text):
     sem, pairs = semantic_score(resume_text, jd_text)
 
     if total:
-        final = round(0.7 * score + 0.3 * sem, 1)
+        final = round(0.2 * score + 0.8 * sem, 1)
         warning = ""
     else:
         final = sem

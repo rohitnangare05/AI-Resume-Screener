@@ -59,7 +59,7 @@ export default function App() {
 
   const totalDays = result ? result.roadmap.reduce((n, r) => n + r.days, 0) : 0;
   const verdict =
-    result && (result.score >= 75 ? "Strong match" : result.score >= 50 ? "Partial match" : "Weak match");
+       result && (result.skill_score < 20 ? "Weak match" : result.score >= 44 ? "Strong match" : result.score >= 30 ? "Partial match" : "Weak match");
 
   return (
     <div className="page">
@@ -111,7 +111,7 @@ export default function App() {
               <div><span>Skill match</span><strong>{result.skill_score}%</strong></div>
               <div><span>Semantic match</span><strong>{result.semantic_score}%</strong></div>
               <p className="muted">
-                Final score = 70% skill match + 30% semantic similarity. Required skills count double.
+               Final score = 20% skill match + 80% semantic similarity. Use it to compare candidates, not as an exam mark.
               </p>
             </div>
           </section>
